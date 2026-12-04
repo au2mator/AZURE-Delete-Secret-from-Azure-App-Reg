@@ -9,11 +9,6 @@ The au2mator Self-Service Portal offers a user-friendly interface for initiating
 
 Delete a Secret from an Azure Application Registration with MS GRAPH API and au2mator Self-Service Portal
 
-
-
-# Demo
-![Demo](/DEMO/AZURE_RemoveSecretFromAppReg.gif)
-
 # Getting Started
 
 1.	<a href="https://click.au2mator.com/au2matorInstall/?utm_source=github&utm_medium=social&utm_campaign=AZURE_RemoveSecretFromAppReg&utm_content=Readme" target="_blank">Install and Download au2mator - Self Service Portal</a>
@@ -26,11 +21,9 @@ Delete a Secret from an Azure Application Registration with MS GRAPH API and au2
 
 5. See our <a href="https://au2mator.com/blog/?utm_source=github&utm_medium=social&utm_campaign=AZURE_RemoveSecretFromAppReg&utm_content=Readme">Blog</a> for more Details
 
-
 # PREMIER SERVICES
 au2mator is happy to support you with Automation! <br>
 Find more Information here: <a href="https://au2mator.com/premier-services/?utm_source=github&utm_medium=social&utm_campaign=AZURE_RemoveSecretFromAppReg&utm_content=Readme" target="_blank">au2mator.com/premier-services</a>
-
 
 # Contribute
 
