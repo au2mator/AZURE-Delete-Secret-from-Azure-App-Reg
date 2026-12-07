@@ -6,6 +6,7 @@
 #
 # v 1.0 Initial Release
 # v 2.0 Migrated to Code Template V 2.0 (a2m_ variables, log levels, KeyVault/Stored/Other authentication)
+# v 2.1 Bugfixes: corrected copied error text (MS Graph API)
 #
 # Last Update: 07.12.2026
 # Code Template V 2.0
@@ -181,10 +182,11 @@ try {
     }
 }
 catch {
-    Write-au2matorLog -Type ERROR -Text "Failed to connect to Azure Rest API"
+    # Fix v2.1: copied text, this question connects to MS Graph, not the Azure REST API
+    Write-au2matorLog -Type ERROR -Text "Failed to connect to MS GRAPH API"
     Write-au2matorLog -Type ERROR -Text $Error
 
-    $a2m_au2matorReturn = "Failed to connect to Azure Rest API, Error: $($_.Exception.Message)"
+    $a2m_au2matorReturn = "Failed to connect to MS GRAPH API, Error: $($_.Exception.Message)"
     return $a2m_au2matorReturn
 }
 
